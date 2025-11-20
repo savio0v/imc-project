@@ -141,5 +141,3 @@ Sugestões e melhorias são bem-vindas! Sinta-se à vontade para abrir issues ou
 Este projeto é de código aberto e está disponível para uso educacional e pessoal.
 
 ---
-
-Desenvolvido com ❤️ usando Python e Tkinter
